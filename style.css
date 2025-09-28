@@ -1,0 +1,123 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+p{
+    font-family: "Inter", sans-serif;   
+}
+h1{
+    font-family: "EB Garamond", serif;   
+}
+section{
+    margin-top: 150px;
+}
+.logo{
+    margin-left: 165px;
+}
+.icons{
+    margin-right: 165px;
+}
+.navbar{
+    background-color: white;
+    color: black;
+    font-family: "Inter", sans-serif;
+}
+.homecontent{
+    border: rgba(110, 93, 91, 0.97);
+    background-color: rgba(110, 93, 91, 0.97);
+    width: 420px;
+    height: 640px;    
+}
+.homecontent img{
+    margin-top: 120px;
+}
+.homecontent p{
+    margin-top: 40px;
+}
+
+.homecontent a{
+    border: solid;
+    background-color: white;
+    text-decoration: none;
+    color:rgba(110, 93, 91, 0.97);
+    padding: 5px 60px;
+    display: inline-block;
+    margin-top: 20px;
+    
+}
+.card:hover{
+    box-shadow: 2px 3px 5px;
+}
+
+.card-text{
+    font-family: "Inter", sans-serif;   
+}
+.second{
+    margin-top: 40px;
+}
+
+.second p{
+    margin-left: 50px; 
+}
+.about{
+    margin-top: 80px;
+}
+footer{
+    background-color: rgb(33, 31, 31);
+    color: #f3e9e0;            
+    padding: 40px 0 20px;
+}
+
+footer h5 {
+  color: #fffaf5;
+  font-size: 14px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+footer a {
+  color: #f3e9e0;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+.footer-logo p {
+  font-size: 14px;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.footer-logo .btn {
+  margin-top: 15px;
+  border: 1px solid #f3e9e0;
+  color: #fffaf5;
+  border-radius: 25px; 
+  padding: 8px 18px;
+}
+
+.footer-logo .btn:hover {
+  background: rgb(33, 31, 31);
+  border-color: rgb(33, 31, 31);
+  color: #fffaf5;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  padding-top: 15px;
+  font-size: 13px;
+  color: #e2d6c9;
+}
+
+.footer-bottom a {
+  color: #e2d6c9;
+}
+
+.footer-bottom a:hover {
+  color: #fff;
+}

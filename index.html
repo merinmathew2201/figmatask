@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIGMATASK</title>
+    <!-- css -->
+    <link rel="stylesheet" href="./style.css">
+    <!--google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Dancing+Script:wght@400..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libertinus+Serif+Display&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+CA:wght@100..400&family=Roboto+Slab:wght@100..900&family=Satisfy&family=Story+Script&display=swap"
+        rel="stylesheet">
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img class="logo" src="./assests/logo.png" alt="logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item px-3">
+                        <a class="nav-link " aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item px-3">
+                        <a class="nav-link" href="#shop">Shop</a>
+                    </li>
+                    <li class="nav-item px-3">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item px-3">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto mb-2  mb-lg-0 icons">
+                    <li class="px-3"><a href="#"><img src="./assests/Search.png" alt=""></a></li>
+                    <li class="px-3"><a href="#"><img src="./assests/Avatar.png" alt=""></a></li>
+                    <li class="px-3"><a href="#"><img src="./assests/Heart.png" alt=""></a></li>
+                    <li class="px-3"><a href="#"><img src="./assests/Shopping cart.png" alt=""></a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- home -->
+        <!--carousal  -->
+        <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./assests/slider1.png" height="640px" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block homecontent">
+                        <img src="./assests/Iconhome.png" alt="">
+                        <p>Handcrafted in Viet Nam since 1650</p>
+                        <h1>BAT TRANG <br> DINNER SET</h1>
+                        <a href="">SHOP NOW</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./assests/slider2.png" height="640px" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block homecontent">
+                        <img src="./assests/Iconhome.png" alt="">
+                        <p>Handcrafted in Viet Nam since 1650</p>
+                        <h1>BAT TRANG <br> DINNER SET</h1>
+                        <a href="">SHOP NOW</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./assests/slider3.png" height="640px" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block homecontent">
+                        <img src="./assests/Iconhome.png" alt="">
+                        <p>Handcrafted in Viet Nam since 1650</p>
+                        <h1>BAT TRANG <br> DINNER SET</h1>
+                        <a href="">SHOP NOW</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./assests/slider4.png" height="640px" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block homecontent ">
+                        <img src="./assests/Iconhome.png" alt="">
+                        <p>Handcrafted in Viet Nam since 1650</p>
+                        <h1>BAT TRANG <br> DINNER SET</h1>
+                        <a href="">SHOP NOW</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./assests/slider5.png" height="640px" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block homecontent">
+                        <img src="./assests/Iconhome.png" alt="">
+                        <p>Handcrafted in Viet Nam since 1650</p>
+                        <h1>BAT TRANG <br> DINNER SET</h1>
+                        <a href="" class="">SHOP NOW</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+ 
+
+    <!-- first -->
+    <section class="first">
+        <div class="d-flex md-flex-row flex-wrap justify-content-center align-items-center gap-5 my-5 fw-bold">
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/card1-1.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text text-center">TABLEWARE</p>
+                </div>
+            </div>
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/card1-2.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text text-center">HOMEDECOR</p>
+                </div>
+            </div>
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/card1-3.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text text-center">HOLIDAY</p>
+                </div>
+            </div>
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/card1-4.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text text-center">COLLECTION</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- second -->
+    <section>
+        <div class="container d-flex flex-column flex-lg-row text-center my-5  second ">
+            <div class=" ms-5 px-5  bg-body-secondary mb-4 mb-lg-0">
+                <h1 class="my-5">UP TO 40% OFF OUR <br>CHRISTMAS COLLECTION</h1>
+                <p>Bring joy to your home this holiday season. <br>
+                    Discover cozy, elegant designs with festive discounts you’ll love.</p>
+                <a href="" class="btn btn-outline-dark ">SHOP NOW</a>
+            </div>
+
+            <div>
+                <img class="img-fluid" src="./assests/grid1.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- about -->
+    <section id="about">
+        <div class="text-center about">
+            <h1>ABOUT MOON</h1>
+            <p class="mt-5">Moon's handmade ceramic products have been around <br>since 1650, let's explore our journey
+            </p>
+        </div>
+        <div class="container d-flex flex-column flex-lg-row text-center my-5  second">
+            <div class="ms-5 px-5 bg-body-secondary mb-4 mb-lg-0">
+                <h1 class="my-3">1910</h1>
+                <p>Our journey began with handcrafted ceramics, carefully shaped by artisans who believed in timeless
+                    beauty. Every piece told a story of heritage and tradition.</p>
+            </div>
+
+            <div>
+                <img class="img-fluid" src="./assests/about1.png" alt="">
+            </div>
+        </div>
+        <div class="container d-flex flex-column flex-lg-row text-center my-5  second">
+            <div class="ms-5 mb-4 mb-lg-0">
+                <img class="img-fluid" src="./assests/about2.png" alt="">
+            </div>
+            <div class=" px-5 bg-body-secondary ">
+                <h1 class="my-3">1990</h1>
+                <p>Through decades of craftsmanship, our designs evolved — blending modern artistry with festive charm.
+                    Each Christmas brought new inspirations, colors, and patterns.</p>
+            </div>
+        </div>
+        <div class="container d-flex flex-column flex-lg-row text-center my-5  second">
+            <div class="ms-5 px-5 bg-body-secondary mb-4 mb-lg-0">
+                <h1 class="my-3">2025</h1>
+                <p>We embraced sustainable practices, ensuring every creation not only celebrated the holidays but also
+                    respected nature. Our Christmas Collection became a symbol of warmth, joy, and conscious living.</p>
+            </div>
+
+            <div class="">
+                <img class="img-fluid" src="./assests/about3.png" alt="">
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- works -->
+    <section>
+        <div class="container ">
+            <div class="row">
+                <div class="col-md-6">
+                    <img class="img-fluid" src="./assests/work.png" alt="">
+                </div>
+                <div class="col-md-6 my-5">
+                    <h1>HOW WE WORKS</h1>
+                    <p class="mt-3 fw-bold">Product Design</p>
+                    <p>We begin with unique ideas, turning inspiration into timeless ceramic designs.</p>
+                    <p class="fw-bold">Crafted</p>
+                    <p>Every piece is carefully handcrafted by skilled artisans with attention to detail.</p>
+                    <p class="fw-bold">Sell Product</p>
+                    <p>Our products reach customers worldwide through our trusted online and offline stores.</p>
+                </div>
+            </div>
+    </section>
+
+    <!-- best sellers -->
+    <section id="shop">
+        <h1 class="text-center my-5">BEST SELLERS</h1>
+        <div class="d-flex md-flex-row flex-wrap justify-content-center align-items-center gap-5 my-5 ">
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/card2-1.png" class="card-img-top" alt="...">
+                <div class="card-body ">
+                    <p class="card-text fw-bold">SMALL ECRU COMPOTE</p>
+                    <p>$49.00</p>
+                    <a href="" class="btn btn-outline-dark px-5">ADD TO CART</a>
+                </div>
+            </div>
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/card2-2.png" class="card-img-top" alt="...">
+                <div class="card-body ">
+                    <p class="card-text fw-bold">WARRICK WHITE VASE</p>
+                    <p>$49.00</p>
+                    <a href="" class="btn btn-outline-dark px-5">ADD TO CART</a>
+                </div>
+            </div>
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/card2-3.png" class="card-img-top" alt="...">
+                <div class="card-body ">
+                    <p class="card-text fw-bold">PORCELAIN PLATE</p>
+                    <p>$49.00</p>
+                    <a href="" class="btn btn-outline-dark px-5">ADD TO CART</a>
+                </div>
+            </div>
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/card2-4.png" class="card-img-top" alt="...">
+                <div class="card-body ">
+                    <p class="card-text fw-bold">WARRICK WHITE</p>
+                    <p>$49.00</p>
+                    <a href="" class="btn btn-outline-dark px-5">ADD TO CART</a>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex md-flex-row flex-wrap justify-content-center align-items-center gap-5 my-5 ">
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/card2-5.png" class="card-img-top" alt="...">
+                <div class="card-body ">
+                    <p class="card-text fw-bold">VASE ROUNDED POT</p>
+                    <p>$49.00</p>
+                    <a href="" class="btn btn-outline-dark px-5">ADD TO CART</a>
+                </div>
+            </div>
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/card2-6.png" class="card-img-top" alt="...">
+                <div class="card-body ">
+                    <p class="card-text fw-bold">MARIN WHITE PLATE</p>
+                    <p>$49.00</p>
+                    <a href="" class="btn btn-outline-dark px-5">ADD TO CART</a>
+                </div>
+            </div>
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/card2-7.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text fw-bold">TALL CERAMIC VASE</p>
+                    <p>$49.00</p>
+                    <a href="" class="btn btn-outline-dark px-5">ADD TO CART</a>
+                </div>
+            </div>
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/card2-8.png" class="card-img-top" alt="...">
+                <div class="card-body ">
+                    <p class="card-text fw-bold">LUANA BOWL</p>
+                    <p>$49.00</p>
+                    <a href="" class="btn btn-outline-dark px-5">ADD TO CART</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- our blog -->
+    <section>
+        <h1 class="text-center">OUR BLOG</h1>
+        <div class="container d-flex flex-column flex-lg-row text-center my-5  second">
+            <div class=" ms-5 px-5  bg-body-secondary mb-4 mb-lg-0">
+                <h1 class="my-5">THE SECRETS TO A <br>KITCHEN ROOM </h1>
+                <p>A kitchen room tells its story through the pottery it holds.</p>
+                <a href="" class="btn btn-outline-dark ">READ MORE</a>
+            </div>
+
+            <div>
+                <img class="img-fluid" src="./assests/blog.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- meet our team -->
+    <section class="first text-center">
+        <h1 class="text-center"> OUR TEAM</h1>
+        <div class="d-flex md-flex-row flex-wrap justify-content-center align-items-center gap-5 my-5 ">
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/team1.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text text-center fw-bold">BERNIE PATTERSON</p>
+                    <p>CEO & Founder</p>
+                </div>
+            </div>
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/team2.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text text-center fw-bold">OPHELIA VASE</p>
+                    <p>Creative Director</p>
+                </div>
+            </div>
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/team3.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text text-center fw-bold">CORBIN HOSSAIN</p>
+                    <p>Artist</p>
+                </div>
+            </div>
+            <div class="card card border-0 rounded-0" style="width: 15rem;">
+                <img src="./assests/team4.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text text-center fw-bold">SEREN BOWL</p>
+                    <p>Marketing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- sign up -->
+    <section id="contact" class="text-center">
+        <p>Sign up for emails</p>
+        <h1>FOR NEWS, COLLECTIONS & MORE</h1>
+        <a href="" class="text-body-tertiary">Enter your email address</a>
+        <div class="mt-4"><a href=""  class="btn btn-outline-dark ">SIGN UP</a></div>
+    </section>
+
+    <!-- footer -->
+    <section class="text-light">
+        <footer>
+            <div class="container">
+                <div class="row footer-top">
+                    <!-- Left Section -->
+                    <div class="col-md-6 footer-logo border-end">
+                        <img class="mb-4" src="./assests/footer.png" alt="">
+                        <p>Handcrafted ceramic plates and pottery, made with love and tradition. Every piece tells a
+                            story.
+                        </p>
+                        <a href="#" class="btn btn-outline-light btn-sm">GET STARTED→</a>
+                    </div>
+
+                    <!-- About -->
+                    <div class="col-md-6 footer-column ">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <h5>About Us</h5>
+                                <ul class="list-unstyled">
+                                    <li><a  href="#">Our Story</a></li>
+                                    <li><a  href="#">Craftsmanship</a></li>
+                                    <li><a  href="#">Sustainability</a></li>
+                                    <li><a  href="#">Testimonials</a></li>
+                                    <li><a  href="#">Privacy Policy</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-md-3 footer-column ">
+                                <h5>Shop</h5>
+                                <ul class="list-unstyled ">
+                                    <li><a  href="#">Dinner Plates</a></li>
+                                    <li><a  href="#">Serving Bowls</a></li>
+                                    <li><a href="#">Tea Sets</a></li>
+                                    <li><a  href="#">Decor Pieces</a></li>
+                                    <li><a href="#">Custom Orders</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-md-3  footer-column">
+                                <h5>Explore</h5>
+                                <ul class="list-unstyled">
+                                    <li><a  href="#">Collections</a></li>
+                                    <li><a  href="#">Workshops</a></li>
+                                    <li><a  href="#">Gift Cards</a></li>
+                                    <li><a  href="#">Lookbook</a></li>
+                                    <li><a  href="#">Wholesale</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        </div>
+                </div>
+                
+                <!-- Bottom -->
+                <div class="border-top footer-bottom">
+                    <p class="mt-5 text-center">© 2025 MOON | All Rights Reserved |
+                        <a class="text-light" href="#">Terms & Conditions</a> |
+                        <a class="text-light" href="#">Privacy Policy</a>
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+    </section>
+
+</body>
+<!-- bootstap script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</html>
